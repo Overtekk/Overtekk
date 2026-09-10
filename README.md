@@ -219,6 +219,27 @@
     </table>
   </details>
 
+  <details style="margin-left: 20px;">
+    <summary>📌 Circle 5</summary>
+    <table width="100%">
+      <tr>
+        <th width="30%">Project</th>
+        <th width="70%">Description</th>
+      </tr>
+      <tr>
+        <td align="center">
+          <a href="https://github.com/Overtekk/The-Answer-Protocol">
+            <img src="assets/netpractice.png" width="150" alt="The Answer Protocol"/>
+          </a>
+        </td>
+        <td>
+          <strong>The Answer Protocol (C++)</strong><br>
+          A shared-world retro text adventure.
+        </td>
+      </tr>
+    </table>
+  </details>
+
 </details>
 
 ---
