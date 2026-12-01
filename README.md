@@ -229,7 +229,7 @@
       <tr>
         <td align="center">
           <a href="https://github.com/Overtekk/The-Answer-Protocol">
-            <img src="assets/netpractice.png" width="150" alt="The Answer Protocol"/>
+            <img src="assets/tap.png" width="150" alt="The Answer Protocol"/>
           </a>
         </td>
         <td>
